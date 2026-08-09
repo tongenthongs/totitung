@@ -1,0 +1,6 @@
+{
+  "name": "Entong Store",
+  "description": "Separated Dual-Portal Joko Store Management & Native WhatsApp Chat System with Entong Store Integration",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
